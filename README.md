@@ -15,7 +15,7 @@ Written in Rust.</p>
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [RustyRAR-v0.3.1-windows-x64-setup.exe](../../releases) | Run installer → launch RustyRAR |
+| **Windows x64** | [RustyRAR-v0.3.1-windows-x64.7z](../../releases) | Run installer → launch RustyRAR |
 | **Linux x64** | [RustyRAR-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
 > [!IMPORTANT]
